@@ -33,3 +33,5 @@ Categorical variables are converted into numerical using one-hot encoding. The n
 The logistic regression model is used to investigate whether webpage characteristics can predict the presence of copyright indicators. The model is trained and evaluated using separate training and testing datasets.
 Regression coefficients are examined to find associations between webpage characteristics and copyright indicator presence. 
 
+# Limitations
+This study has several important limitations. First, the presence of an explicit copyright indicator does not necessarily establish that a webpage is legally copyrighted. Similarly, the absence of these indicators does not mean that a webpage is free from copyright protection. Second, the analysis uses a sample of Common Crawl webpages rather than the complete archive. Sampling choices may influence the observed patterns. Third, the logistic regression model is limited to the selected webpage characteristics and cannot determine actual copyright ownership or licensing permissions. Finally, the presence of a webpage in Common Crawl does not establish that it was included in any particular generative AI training dataset. 
